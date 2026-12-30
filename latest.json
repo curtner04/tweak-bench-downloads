@@ -1,8 +1,8 @@
 {
     "Schema":  1,
     "App":  "TB",
-    "Version":  "1.28.1",
-    "DownloadUrl":  "https://github.com/curtner04/tweak-bench-downloads/releases/download/tweak-bench-1.28.1-b3feac3e152eb72b/TB-Setup.exe",
-    "SHA256":  "b3feac3e152eb72b726dbdafe72c6334bb176d375be57a02f893f4875dd9d563",
-    "Bytes":  2961594
+    "Version":  "1.29.0",
+    "DownloadUrl":  "https://github.com/curtner04/tweak-bench-downloads/releases/download/tweak-bench-1.29.0-90e76286de79c467/TB-Setup.exe",
+    "SHA256":  "90e76286de79c46703e3ec4bfe72382ddfeb7dea084267f13b0fa1274a733a5c",
+    "Bytes":  2997067
 }
